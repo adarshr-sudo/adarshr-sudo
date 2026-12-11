@@ -44,6 +44,6 @@ Currently **SDE III at Tesco**, working on retail supply chain and depot forecas
 
 ---
 
-**[LinkedIn](https://www.linkedin.com/in/adarshr-ravichandran)** · [adarsh60019@gmail.com](mailto:adarsh60019@gmail.com) · Bengaluru, India
+**[adarsh60019@gmail.com](mailto:adarsh60019@gmail.com)** · Bengaluru, India
 
 <sub>Off the clock: motorcycles, Himalayan trekking, football, and a slowly growing coin collection.</sub>
