@@ -25,9 +25,11 @@ Currently **SDE III at Tesco**, working on retail supply chain and depot forecas
 - Delivered blockchain integrations and financial infrastructure at BitGo, where correctness is not negotiable.
 - Mentored engineers and led architecture and code review across teams.
 
-### Open source
+### Selected work
 
-- [thanos-io/thanos](https://github.com/thanos-io/thanos) — contributing to the storage and API layers of the CNCF long-term Prometheus metrics project: block compaction, store gateway, and Prometheus API compatibility.
+**[ai-cloud-ops](https://github.com/adarshr-sudo/ai-cloud-ops)** — Agentic AIOps platform for production incidents: LLM agents correlate operational evidence across Kubernetes, AWS, OpenTelemetry and GitHub, produce citation-grounded root-cause analysis, and propose remediation that stays human-approved and observable. Built with LangGraph, MCP and hybrid retrieval.
+
+**[thanos-io/thanos](https://github.com/thanos-io/thanos)** — upstream contributions to the storage and API layers of the CNCF long-term Prometheus metrics project: block compaction, store gateway, and Prometheus API compatibility, with regression tests that fail on `main`.
 
 ### Toolbox
 
