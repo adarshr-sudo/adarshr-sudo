@@ -1,49 +1,41 @@
-# Adarsh Ravichandran
+### hey, I'm Adarsh 👋
 
-**Distributed systems · cloud infrastructure · platform engineering**
+I build distributed systems and then spend a surprising amount of time apologising to them.
 
-Nine years building and operating backend systems where reliability is the product: multi-cloud Kubernetes platforms, observability at scale, cloud cost control, and — increasingly — AI-driven operational tooling.
+Nine years in production software, mostly on the part that pages someone at 3am: storage, consensus, telemetry, and the Kubernetes platforms that everything else quietly hides behind. I like the debugging and the design doc in roughly equal measure.
 
-Currently **SDE III at Tesco**, working on retail supply chain and depot forecasting systems. Previously **Staff Software Engineer at Tessell**, and before that BitGo, Ally.io, PandoCorp and GE Digital.
-
----
-
-### What I work on
-
-- **Distributed systems** — designing for high availability, fault tolerance and predictable behaviour under load, rather than hoping the happy path holds.
-- **Platform engineering** — Kubernetes platforms across AWS and Azure (EKS, AKS), cluster autoscaling with Karpenter, and the paved roads that let product teams ship without owning infrastructure.
-- **Observability & reliability** — VictoriaMetrics and Elasticsearch at scale, alerting that fires for a reason, incident response that converges quickly.
-- **FinOps** — cost visibility and optimisation as an engineering discipline, not a monthly spreadsheet exercise.
-- **AI-driven engineering** — LLM applications, agents and RAG applied to real operational problems: incident triage, engineering automation, intelligent diagnosis.
-
-### Selected impact
-
-- Cut incident mean time to resolution from roughly **24 hours to under 2 hours** by building an AI-assisted incident triage workflow.
-- Built cloud cost visibility and optimisation tooling that made spend attributable per team and per workload.
-- Operated Kubernetes infrastructure across AWS and Azure, including autoscaling and multi-cloud standardisation.
-- Scaled large-scale observability and Elasticsearch infrastructure serving production traffic.
-- Delivered blockchain integrations and financial infrastructure at BitGo, where correctness is not negotiable.
-- Mentored engineers and led architecture and code review across teams.
-
-### Selected work
-
-**[ai-cloud-ops](https://github.com/adarshr-sudo/ai-cloud-ops)** — Agentic AIOps platform for production incidents: LLM agents correlate operational evidence across Kubernetes, AWS, OpenTelemetry and GitHub, produce citation-grounded root-cause analysis, and propose remediation that stays human-approved and observable. Built with LangGraph, MCP and hybrid retrieval.
-
-**[thanos-io/thanos](https://github.com/thanos-io/thanos)** — upstream contributions to the storage and API layers of the CNCF long-term Prometheus metrics project: block compaction, store gateway, and Prometheus API compatibility, with regression tests that fail on `main`.
-
-### Toolbox
-
-`Go` · `Java` · `Ruby on Rails` · `SQL` · `Kubernetes` · `Docker` · `AWS` · `Azure` · `Karpenter` · `VictoriaMetrics` · `Elasticsearch` · `PostgreSQL` · `gRPC` · `REST`
-
-### How I work
-
-- Measure first, then optimise — and put the number in the change description.
-- Write the design doc before the code when a change crosses a service boundary.
-- Prefer the simple architecture that a new engineer can reason about at 3am, over the clever one that needs its author present.
-- Optimise for the reviewer: a diff is an argument, so make the reasoning legible.
+These days I work on retail supply chain at **Tesco** — the software that decides whether your local store has milk. Before that I was a Staff Engineer at **Tessell**, and before that a series of increasingly interesting places: BitGo, Ally.io, PandoCorp, GE Digital.
 
 ---
 
-**[adarsh60019@gmail.com](mailto:adarsh60019@gmail.com)** · Bengaluru, India
+#### the stuff I genuinely enjoy
 
-<sub>Off the clock: motorcycles, Himalayan trekking, football, and a slowly growing coin collection.</sub>
+- **Distributed systems** — not the diagram on the slide, the version at 2am with retries, partial failure and a timeout nobody expected.
+- **Platform engineering** — Kubernetes on AWS and Azure, Karpenter doing the autoscaling, and paved roads so product teams never have to think about a cluster.
+- **Observability** — VictoriaMetrics and Elasticsearch at scale. My job is making systems confess.
+- **FinOps** — making the cloud bill smaller without making the product worse.
+- **AI for ops** — letting an agent do the boring triage. Best kind of on-call is the one where the robot already found the answer.
+
+#### things worth clicking
+
+**[ai-cloud-ops](https://github.com/adarshr-sudo/ai-cloud-ops)** — agentic AIOps. Agents chase an incident across Kubernetes, AWS, OpenTelemetry and GitHub, then hand a human a root cause with receipts and a remediation they get to approve. LangGraph, MCP, hybrid retrieval.
+
+**[thanos](https://github.com/thanos-io/thanos)** — upstream work on the CNCF long-term metrics store: block compaction, store gateway, and Prometheus API compatibility. I also write the tests that fail on `main` before the fix lands, which is my favourite kind of test.
+
+One of these projects took incident MTTR from about 24 hours to under 2. My pager noticed before my manager did.
+
+#### off the clock
+
+🏍️ Motorcycle, ideally pointed at a mountain
+🏔️ Trekking in the Himalayas
+⚽ Football — the one you play with your feet
+🪙 Numismatics. Small, old, inexplicably valuable coins
+🌍 Solo travel with a bad plan and good luck
+
+---
+
+`Go` `Java` `Ruby` `Kubernetes` `AWS` `Azure` `VictoriaMetrics` `Elasticsearch` `PostgreSQL`
+
+📫 [adarsh60019@gmail.com](mailto:adarsh60019@gmail.com) · Bengaluru, India
+
+<sub>Currently: learning eBPF the hard way, and losing an argument with a BPF verifier.</sub>
