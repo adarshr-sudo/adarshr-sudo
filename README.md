@@ -20,6 +20,8 @@ These days I work on retail supply chain at **Tesco** — the software that deci
 
 **[ai-cloud-ops](https://github.com/adarshr-sudo/ai-cloud-ops)** — agentic AIOps. Agents chase an incident across Kubernetes, AWS, OpenTelemetry and GitHub, then hand a human a root cause with receipts and a remediation they get to approve. LangGraph, MCP, hybrid retrieval.
 
+**[golang/go](https://github.com/golang/go/commit/776e1709e59c2c50d93467e666d4bb8955b32ed3)** — one merged commit in the Go standard library (*math/bits*, adding an example for `OnesCount`). Small, from 2019, and still mine.
+
 **[thanos](https://github.com/thanos-io/thanos)** — occasional contributor to the CNCF long-term metrics store. My one patch so far makes the ruler's `/api/v1/alerts` response match the Prometheus API ([#9202](https://github.com/thanos-io/thanos/pull/9202)), which is about as glamorous as infrastructure gets. I'm slowly reading my way through the storage internals — compaction, the store gateway — because that's where the interesting problems actually live. Much more reading than writing at this point, and I'm fine with that.
 
 Separately, an AI-assisted triage workflow I built on the job cut incident MTTR from about 24 hours to under 2. My pager noticed before my manager did.
